@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <script src="https://unpkg.com/scrollreveal@4"></script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>responsiveness</title>
+  </head>
+
+  <body
+    class="bg-[radial-gradient(at_50%_100%,rgb(253,230,138),rgb(124,58,237),rgb(12,74,110))] text-white m-0 p-0"
+  >
+    <nav
+      class="flex justify-between items-center p-4 bg-gray-500 h-6 md:px-10 lg:px-16 lg:py-7"
+    >
+      <a class="flex items-center">
+        <h1 class="text-2xl font-bold">WFA</h1>
+      </a>
+      <ul
+        class="hidden lg:flex lg:items-center lg:gap-10 lg:text-lg lg:font-medium"
+      >
+        <a href="">Location</a>
+        <a href="">Offreing</a>
+        <a href="">Pricing</a>
+        <a href="">About us</a>
+      </ul>
+      <div class="flex items-center justify-center gap-10">
+        <div>
+          <a href="">Login</a>
+        </div>
+        <div>
+          <button class="bg-blue-600 px-4 p-2 font-medium rounded">
+            Rgester
+          </button>
+        </div>
+      </div>
+      <div class="flex lg:hidden text-2xl">☰</div>
+    </nav>
+
+    <main class="lg:flex lg:flex-1">
+      <div
+        class="flex items-center justify-center lg:order-2 lg:justify-end lg:mt-30 lg:p-9 img-tansform"
+      >
+        <img
+          src="/img1.jpg"
+          alt="coding img"
+          class="outline outline-white shadow-2xl shadow-black lg:h-[600px] lg:w-[600px] lg:rounded-full"
+        />
+      </div>
+      <div class="space-y-6 mt-10 lg:flex-1 lg:order-1 text-transform">
+        <div class="text-4xl font-bold leading-tight lg:mt-30 lg:px-9">
+          <h2>
+            Let's Switch <br />
+            to remove
+          </h2>
+        </div>
+        <p class="px-9">
+          No prior web development experience is required. We break down each
+          step, providing clear explanations so you can follow along easily. By
+          the end of this tutorial, you'll have a beautiful, responsive website
+          with animations to be proud of.
+        </p>
+        <form class="flex flex-col gap-3 px-4 md:flex-row md:gap-0 lg:px-9">
+          <input
+            type="text"
+            placeholder="Email"
+            class="bg-white text-black px-4 py-3 max-md:rounded-md md:rounded-l-md md:w-80"
+          />
+          <button
+            class="max-md:rounded-md md:rounded-r-md bg-blue-400 px-3 py-3 rounded whitespace-nowrap text-1xl font-bold"
+          >
+            find your office
+          </button>
+        </form>
+        <div class="flex flex-col gap-4 py-8">
+          <p class="font-semibold lg:px-9">Used by these compnies :</p>
+          <ul class="lg:px-9">
+            <i class="fa-brands fa-twitter fa-2x"></i>
+            <i class="fa-solid fa-location-dot fa-2x"></i>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
